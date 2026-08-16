@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator średniej</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main>
+        <div id="pomoc" class="divClass">
+            <h3>Pomoc</h3>
+            <p>
+                Oceny podawaj <strong>pojedynczo</strong>, po wprowadzeniu każdej zatwierdź klikając <strong>"dodaj"</strong> lub naciskając <strong>enter.</strong>
+                Aby usunąć <strong>pojedynczą</strong> ocenę po prostu na nią <strong>kliknij.</strong>
+            </p>
+        </div>
+        <div id="grades-avg-container">
+
+            <div id="grades-container" class="divClass">
+                <h3>Twoje oceny</h3>
+                <p>Podaj pojedynczo oceny:</p>
+                <input type="number" placeholder="6">
+                <button>DODAJ</button>
+                <p id="wynik-wypisanych-ocen"></p>
+            </div>
+            
+            <div id="avg-container" class="divClass">
+                <h3>Twoja średnia</h3>
+                <p>Średnia z podanych ocen to:</p>
+                <p id="wynik-avg">???</p>
+            </div>
+
+        </div>
+    </main>
+    <script src="./main.js"></script>
+</body>
+</html>
